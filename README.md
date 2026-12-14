@@ -1,6 +1,6 @@
 # JT Corthorn
 
-Twelve tools from eleven public project repositories by JT Corthorn, with three fixed-price consulting projects and a separate sourcing service.
+Thirteen tools from twelve public project repositories by JT Corthorn, with three fixed-price consulting projects and a separate sourcing service.
 
 [Browse the portfolio](https://jtcorthorn.github.io/) · [Consulting](https://jtcorthorn.github.io/#consulting)
 
@@ -9,5 +9,7 @@ Twelve tools from eleven public project repositories by JT Corthorn, with three 
 - [AI Workflow Automation](https://jtcorthorn.github.io/#workflow-automation) · USD 3,000 · [Fictional sample](workflow-automation.pdf)
 
 Contact JT on [Fiverr](https://www.fiverr.com/jt_corthorn) to agree on scope and timing.
+
+[Rent or Buy](https://jtcorthorn.github.io/rent-or-buy/) compares renting, buying now and waiting up to two years. [Source and offline downloads](https://github.com/jtcorthorn/rent-or-buy).
 
 Meal Plan opens the My week view in Cart Compass. Training OS links to the gym app and its guide. The project index links to each live site and repository. Autopoiesis has a standalone interactive example here. Serve the files with python -m http.server 8000 and open http://localhost:8000/ to preview. No dependencies or build step.
