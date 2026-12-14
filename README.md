@@ -4,9 +4,11 @@ Thirteen tools from twelve public project repositories by JT Corthorn, with thre
 
 [Browse the portfolio](https://jtcorthorn.github.io/) · [Consulting](https://jtcorthorn.github.io/#consulting)
 
-- [Personal AI Operating System](https://jtcorthorn.github.io/#personal-ai-os) · USD 2,500 · [Fictional sample](personal-ai-os.pdf)
-- [B2B Sales Intelligence](https://jtcorthorn.github.io/#b2b-sales) · USD 1,500 · [Fictional sample](b2b-sales.pdf)
-- [AI Workflow Automation](https://jtcorthorn.github.io/#workflow-automation) · USD 3,000 · [Fictional sample](workflow-automation.pdf)
+- [Personal AI Operating System](https://jtcorthorn.github.io/#personal-ai-os) · [USD 10,000 on Fiverr](https://www.fiverr.com/jt_corthorn/build-a-personal-ai-workspace-for-your-projects-and-decisions) · 14 days · one revision · [Fictional sample](personal-ai-os.pdf)
+- [B2B Sales Intelligence](https://jtcorthorn.github.io/#b2b-sales) · [USD 10,000 on Fiverr](https://www.fiverr.com/jt_corthorn/research-and-rank-25-b2b-accounts-for-your-sales-team) · 10 days · one revision · [Fictional sample](b2b-sales.pdf)
+- [AI Workflow Automation](https://jtcorthorn.github.io/#workflow-automation) · [USD 10,000 on Fiverr](https://www.fiverr.com/jt_corthorn/automate-one-ai-workflow-with-a-custom-python-script) · 21 days · one revision · [Fictional sample](workflow-automation.pdf)
+
+The Personal AI Operating System project includes one 30-minute live text chat on Fiverr. The sample shows a weekly review across three projects. The engagement covers one.
 
 Contact JT on [Fiverr](https://www.fiverr.com/jt_corthorn) to agree on scope and timing.
 
