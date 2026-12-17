@@ -1,6 +1,6 @@
 # JT Corthorn
 
-Thirteen tools from twelve public project repositories by JT Corthorn, with three fixed-price consulting projects and a separate sourcing service.
+Fourteen tools from thirteen public project repositories by JT Corthorn, with three fixed-price consulting projects and a separate sourcing service.
 
 [Browse the portfolio](https://jtcorthorn.github.io/) · [Consulting](https://jtcorthorn.github.io/#consulting)
 
@@ -14,6 +14,8 @@ The Personal AI Operating System project includes one 30-minute live text chat o
 For a free first pass, [organize tagged meeting notes](https://jtcorthorn.github.io/meeting-to-action/) or [check an existing prospect list](https://jtcorthorn.github.io/b2b-prospect-intelligence/). The paid services cover a script tailored to your rules or research into companies in your market.
 
 Contact JT on [Fiverr](https://www.fiverr.com/jt_corthorn) to agree on scope and timing.
+
+[Yokoten](https://jtcorthorn.github.io/yokoten/) tests whether a useful change belongs in a different workplace. [Source, worksheet and assistant kit](https://github.com/jtcorthorn/yokoten).
 
 [Rent or Buy](https://jtcorthorn.github.io/rent-or-buy/) compares renting, buying now and waiting up to two years. [Source and offline downloads](https://github.com/jtcorthorn/rent-or-buy).
 
